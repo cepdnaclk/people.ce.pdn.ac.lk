@@ -1059,9 +1059,22 @@
     }
   },
   "dharshana.k@sliit.lk": {
-    "count": 1,
+    "count": 2,
     "projects": {
       "e18": [
+        {
+          "title": "Personalized Multimodal Emotion Prediction",
+          "category": {
+            "code": "4yp",
+            "title": "Undergraduate Research Projects",
+            "api_url": "https://api.ce.pdn.ac.lk/projects/v1/4yp/"
+          },
+          "project_url": "https://projects.ce.pdn.ac.lk/4yp/e18/Personalized-Multimodal-Emotion-Prediction/",
+          "repo_url": "https://github.com/cepdnaclk/e18-4yp-Personalized-Multimodal-Emotion-Prediction",
+          "page_url": "https://cepdnaclk.github.io/e18-4yp-Personalized-Multimodal-Emotion-Prediction",
+          "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/4yp/thumbnail.jpg",
+          "api_url": "https://api.ce.pdn.ac.lk/projects/v1/4yp/E18/Personalized-Multimodal-Emotion-Prediction/"
+        },
         {
           "title": "Reinforcement Learning enabled Recommendation System For Emotional Support",
           "category": {
@@ -4864,7 +4877,7 @@
     }
   },
   "yasodhav@eng.pdn.ac.lk": {
-    "count": 6,
+    "count": 7,
     "projects": {
       "e20": [
         {
@@ -4936,6 +4949,19 @@
         }
       ],
       "e18": [
+        {
+          "title": "Personalized Multimodal Emotion Prediction",
+          "category": {
+            "code": "4yp",
+            "title": "Undergraduate Research Projects",
+            "api_url": "https://api.ce.pdn.ac.lk/projects/v1/4yp/"
+          },
+          "project_url": "https://projects.ce.pdn.ac.lk/4yp/e18/Personalized-Multimodal-Emotion-Prediction/",
+          "repo_url": "https://github.com/cepdnaclk/e18-4yp-Personalized-Multimodal-Emotion-Prediction",
+          "page_url": "https://cepdnaclk.github.io/e18-4yp-Personalized-Multimodal-Emotion-Prediction",
+          "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/4yp/thumbnail.jpg",
+          "api_url": "https://api.ce.pdn.ac.lk/projects/v1/4yp/E18/Personalized-Multimodal-Emotion-Prediction/"
+        },
         {
           "title": "Reinforcement Learning enabled Recommendation System For Emotional Support",
           "category": {
