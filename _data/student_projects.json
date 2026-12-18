@@ -21829,6 +21829,19 @@
       "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/E21/GloveXcel/"
     },
     {
+      "title": "XAI for Predicting and Interpreting Compound Flood Drought Transitions",
+      "category": {
+        "code": "4yp",
+        "title": "Undergraduate Research Projects",
+        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/4yp/"
+      },
+      "project_url": "https://projects.ce.pdn.ac.lk/4yp/e21/XAI-for-Predicting-and-Interpreting-Compound-Flood-Drought-Transitions/",
+      "repo_url": "https://github.com/cepdnaclk/e21-4yp-XAI-for-Predicting-and-Interpreting-Compound-Flood-Drought-Transitions",
+      "page_url": "https://cepdnaclk.github.io/e21-4yp-XAI-for-Predicting-and-Interpreting-Compound-Flood-Drought-Transitions",
+      "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/4yp/thumbnail.jpg",
+      "api_url": "https://api.ce.pdn.ac.lk/projects/v1/4yp/E21/XAI-for-Predicting-and-Interpreting-Compound-Flood-Drought-Transitions/"
+    },
+    {
       "title": "Smart Crowd Monitoring System Using Yolo And Deepsort",
       "category": {
         "code": "co227",
@@ -22180,6 +22193,19 @@
       "page_url": "https://cepdnaclk.github.io/e21-3yp-HYDRA",
       "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/3yp/thumbnail.jpg",
       "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/E21/HYDRA/"
+    },
+    {
+      "title": "XAI for Predicting and Interpreting Compound Flood Drought Transitions",
+      "category": {
+        "code": "4yp",
+        "title": "Undergraduate Research Projects",
+        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/4yp/"
+      },
+      "project_url": "https://projects.ce.pdn.ac.lk/4yp/e21/XAI-for-Predicting-and-Interpreting-Compound-Flood-Drought-Transitions/",
+      "repo_url": "https://github.com/cepdnaclk/e21-4yp-XAI-for-Predicting-and-Interpreting-Compound-Flood-Drought-Transitions",
+      "page_url": "https://cepdnaclk.github.io/e21-4yp-XAI-for-Predicting-and-Interpreting-Compound-Flood-Drought-Transitions",
+      "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/4yp/thumbnail.jpg",
+      "api_url": "https://api.ce.pdn.ac.lk/projects/v1/4yp/E21/XAI-for-Predicting-and-Interpreting-Compound-Flood-Drought-Transitions/"
     },
     {
       "title": "SmartCityHeatMapGroup22",
@@ -22717,6 +22743,19 @@
     }
   ],
   "E/21/325": [
+    {
+      "title": "XAI for Predicting and Interpreting Compound Flood Drought Transitions",
+      "category": {
+        "code": "4yp",
+        "title": "Undergraduate Research Projects",
+        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/4yp/"
+      },
+      "project_url": "https://projects.ce.pdn.ac.lk/4yp/e21/XAI-for-Predicting-and-Interpreting-Compound-Flood-Drought-Transitions/",
+      "repo_url": "https://github.com/cepdnaclk/e21-4yp-XAI-for-Predicting-and-Interpreting-Compound-Flood-Drought-Transitions",
+      "page_url": "https://cepdnaclk.github.io/e21-4yp-XAI-for-Predicting-and-Interpreting-Compound-Flood-Drought-Transitions",
+      "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/4yp/thumbnail.jpg",
+      "api_url": "https://api.ce.pdn.ac.lk/projects/v1/4yp/E21/XAI-for-Predicting-and-Interpreting-Compound-Flood-Drought-Transitions/"
+    },
     {
       "title": "Heat_map",
       "category": {
@@ -26394,7 +26433,7 @@
       "project_url": "https://projects.ce.pdn.ac.lk/co2060/e23/NexClinic/",
       "repo_url": "https://github.com/cepdnaclk/e23-co2060-NexClinic",
       "page_url": "https://cepdnaclk.github.io/e23-co2060-NexClinic",
-      "thumbnail_url": "https://cepdnaclk.github.io/e23-co2060-NexClinic/data/thumbnail.jpg",
+      "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/co2060/thumbnail.jpg",
       "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co2060/E23/NexClinic/"
     },
     {
@@ -26892,7 +26931,7 @@
       "project_url": "https://projects.ce.pdn.ac.lk/co2060/e23/NexClinic/",
       "repo_url": "https://github.com/cepdnaclk/e23-co2060-NexClinic",
       "page_url": "https://cepdnaclk.github.io/e23-co2060-NexClinic",
-      "thumbnail_url": "https://cepdnaclk.github.io/e23-co2060-NexClinic/data/thumbnail.jpg",
+      "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/co2060/thumbnail.jpg",
       "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co2060/E23/NexClinic/"
     }
   ],
@@ -26937,7 +26976,7 @@
       "project_url": "https://projects.ce.pdn.ac.lk/co2060/e23/NexClinic/",
       "repo_url": "https://github.com/cepdnaclk/e23-co2060-NexClinic",
       "page_url": "https://cepdnaclk.github.io/e23-co2060-NexClinic",
-      "thumbnail_url": "https://cepdnaclk.github.io/e23-co2060-NexClinic/data/thumbnail.jpg",
+      "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/co2060/thumbnail.jpg",
       "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co2060/E23/NexClinic/"
     },
     {
@@ -27111,7 +27150,7 @@
       "project_url": "https://projects.ce.pdn.ac.lk/co2060/e23/NexClinic/",
       "repo_url": "https://github.com/cepdnaclk/e23-co2060-NexClinic",
       "page_url": "https://cepdnaclk.github.io/e23-co2060-NexClinic",
-      "thumbnail_url": "https://cepdnaclk.github.io/e23-co2060-NexClinic/data/thumbnail.jpg",
+      "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/co2060/thumbnail.jpg",
       "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co2060/E23/NexClinic/"
     },
     {

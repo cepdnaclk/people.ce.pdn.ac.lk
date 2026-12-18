@@ -2807,6 +2807,26 @@
       ]
     }
   },
+  "ouri@eng.pdn.ac.lk": {
+    "count": 1,
+    "projects": {
+      "e21": [
+        {
+          "title": "XAI for Predicting and Interpreting Compound Flood Drought Transitions",
+          "category": {
+            "code": "4yp",
+            "title": "Undergraduate Research Projects",
+            "api_url": "https://api.ce.pdn.ac.lk/projects/v1/4yp/"
+          },
+          "project_url": "https://projects.ce.pdn.ac.lk/4yp/e21/XAI-for-Predicting-and-Interpreting-Compound-Flood-Drought-Transitions/",
+          "repo_url": "https://github.com/cepdnaclk/e21-4yp-XAI-for-Predicting-and-Interpreting-Compound-Flood-Drought-Transitions",
+          "page_url": "https://cepdnaclk.github.io/e21-4yp-XAI-for-Predicting-and-Interpreting-Compound-Flood-Drought-Transitions",
+          "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/4yp/thumbnail.jpg",
+          "api_url": "https://api.ce.pdn.ac.lk/projects/v1/4yp/E21/XAI-for-Predicting-and-Interpreting-Compound-Flood-Drought-Transitions/"
+        }
+      ]
+    }
+  },
   "pandukaneluwala@eng.pdn.ac.lk": {
     "count": 0,
     "projects": {}
@@ -4427,8 +4447,23 @@
     }
   },
   "upuljm@eng.pdn.ac.lk": {
-    "count": 21,
+    "count": 22,
     "projects": {
+      "e21": [
+        {
+          "title": "XAI for Predicting and Interpreting Compound Flood Drought Transitions",
+          "category": {
+            "code": "4yp",
+            "title": "Undergraduate Research Projects",
+            "api_url": "https://api.ce.pdn.ac.lk/projects/v1/4yp/"
+          },
+          "project_url": "https://projects.ce.pdn.ac.lk/4yp/e21/XAI-for-Predicting-and-Interpreting-Compound-Flood-Drought-Transitions/",
+          "repo_url": "https://github.com/cepdnaclk/e21-4yp-XAI-for-Predicting-and-Interpreting-Compound-Flood-Drought-Transitions",
+          "page_url": "https://cepdnaclk.github.io/e21-4yp-XAI-for-Predicting-and-Interpreting-Compound-Flood-Drought-Transitions",
+          "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/4yp/thumbnail.jpg",
+          "api_url": "https://api.ce.pdn.ac.lk/projects/v1/4yp/E21/XAI-for-Predicting-and-Interpreting-Compound-Flood-Drought-Transitions/"
+        }
+      ],
       "e20": [
         {
           "title": "AI Enabled Digital Twin for Crack Evolution in Concrete Beams ",
