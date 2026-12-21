@@ -12675,6 +12675,19 @@
   ],
   "E/19/170": [
     {
+      "title": "E Commerce Website",
+      "category": {
+        "code": "co226",
+        "title": "Database Projects (CO226)",
+        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co226/"
+      },
+      "project_url": "https://projects.ce.pdn.ac.lk/co226/e19/E-Commerce-Website/",
+      "repo_url": "https://github.com/cepdnaclk/e19-co226-E-Commerce-Website",
+      "page_url": "https://cepdnaclk.github.io/e19-co226-E-Commerce-Website",
+      "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/co226/thumbnail.jpg",
+      "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co226/E19/E-Commerce-Website/"
+    },
+    {
       "title": "Pera Swarm Modular Robots",
       "category": {
         "code": "3yp",
@@ -14456,6 +14469,19 @@
   ],
   "E/19/349": [
     {
+      "title": "E Commerce Website",
+      "category": {
+        "code": "co226",
+        "title": "Database Projects (CO226)",
+        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co226/"
+      },
+      "project_url": "https://projects.ce.pdn.ac.lk/co226/e19/E-Commerce-Website/",
+      "repo_url": "https://github.com/cepdnaclk/e19-co226-E-Commerce-Website",
+      "page_url": "https://cepdnaclk.github.io/e19-co226-E-Commerce-Website",
+      "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/co226/thumbnail.jpg",
+      "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co226/E19/E-Commerce-Website/"
+    },
+    {
       "title": "automated sun tracking solar pv power plant monitoring",
       "category": {
         "code": "3yp",
@@ -15090,6 +15116,19 @@
     }
   ],
   "E/19/413": [
+    {
+      "title": "E Commerce Website",
+      "category": {
+        "code": "co226",
+        "title": "Database Projects (CO226)",
+        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co226/"
+      },
+      "project_url": "https://projects.ce.pdn.ac.lk/co226/e19/E-Commerce-Website/",
+      "repo_url": "https://github.com/cepdnaclk/e19-co226-E-Commerce-Website",
+      "page_url": "https://cepdnaclk.github.io/e19-co226-E-Commerce-Website",
+      "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/co226/thumbnail.jpg",
+      "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co226/E19/E-Commerce-Website/"
+    },
     {
       "title": "smart supermarket navigation system",
       "category": {
@@ -26252,6 +26291,19 @@
       "page_url": "https://cepdnaclk.github.io/e23-co2060-MPhil-PhD-Lifecycle-Management-System",
       "thumbnail_url": "https://cepdnaclk.github.io/e23-co2060-MPhil-PhD-Lifecycle-Management-System/data/thumbnail.jpg",
       "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co2060/E23/MPhil-PhD-Lifecycle-Management-System/"
+    },
+    {
+      "title": "Air Pollution Prediction Pipeline CO5420 Group 10",
+      "category": {
+        "code": "co542",
+        "title": "Neural Networks Projects (CO542)",
+        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co542/"
+      },
+      "project_url": "https://projects.ce.pdn.ac.lk/co542/e23/Air-Pollution-Prediction-Pipeline-CO5420-Group-10/",
+      "repo_url": "https://github.com/cepdnaclk/e23-co542-Air-Pollution-Prediction-Pipeline-CO5420-Group-10",
+      "page_url": "https://cepdnaclk.github.io/e23-co542-Air-Pollution-Prediction-Pipeline-CO5420-Group-10",
+      "thumbnail_url": "https://cepdnaclk.github.io/e23-co542-Air-Pollution-Prediction-Pipeline-CO5420-Group-10/data/thumbnail.jpg",
+      "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co542/E23/Air-Pollution-Prediction-Pipeline-CO5420-Group-10/"
     }
   ],
   "E/23/035": [
@@ -26626,6 +26678,19 @@
       "page_url": "https://cepdnaclk.github.io/e23-co2060-MPhil-PhD-Lifecycle-Management-System",
       "thumbnail_url": "https://cepdnaclk.github.io/e23-co2060-MPhil-PhD-Lifecycle-Management-System/data/thumbnail.jpg",
       "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co2060/E23/MPhil-PhD-Lifecycle-Management-System/"
+    },
+    {
+      "title": "Air Pollution Prediction Pipeline CO5420 Group 10",
+      "category": {
+        "code": "co542",
+        "title": "Neural Networks Projects (CO542)",
+        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co542/"
+      },
+      "project_url": "https://projects.ce.pdn.ac.lk/co542/e23/Air-Pollution-Prediction-Pipeline-CO5420-Group-10/",
+      "repo_url": "https://github.com/cepdnaclk/e23-co542-Air-Pollution-Prediction-Pipeline-CO5420-Group-10",
+      "page_url": "https://cepdnaclk.github.io/e23-co542-Air-Pollution-Prediction-Pipeline-CO5420-Group-10",
+      "thumbnail_url": "https://cepdnaclk.github.io/e23-co542-Air-Pollution-Prediction-Pipeline-CO5420-Group-10/data/thumbnail.jpg",
+      "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co542/E23/Air-Pollution-Prediction-Pipeline-CO5420-Group-10/"
     }
   ],
   "E/23/122": [
@@ -26774,6 +26839,19 @@
       "page_url": "https://cepdnaclk.github.io/e23-co2060-MPhil-PhD-Lifecycle-Management-System",
       "thumbnail_url": "https://cepdnaclk.github.io/e23-co2060-MPhil-PhD-Lifecycle-Management-System/data/thumbnail.jpg",
       "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co2060/E23/MPhil-PhD-Lifecycle-Management-System/"
+    },
+    {
+      "title": "Air Pollution Prediction Pipeline CO5420 Group 10",
+      "category": {
+        "code": "co542",
+        "title": "Neural Networks Projects (CO542)",
+        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co542/"
+      },
+      "project_url": "https://projects.ce.pdn.ac.lk/co542/e23/Air-Pollution-Prediction-Pipeline-CO5420-Group-10/",
+      "repo_url": "https://github.com/cepdnaclk/e23-co542-Air-Pollution-Prediction-Pipeline-CO5420-Group-10",
+      "page_url": "https://cepdnaclk.github.io/e23-co542-Air-Pollution-Prediction-Pipeline-CO5420-Group-10",
+      "thumbnail_url": "https://cepdnaclk.github.io/e23-co542-Air-Pollution-Prediction-Pipeline-CO5420-Group-10/data/thumbnail.jpg",
+      "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co542/E23/Air-Pollution-Prediction-Pipeline-CO5420-Group-10/"
     }
   ],
   "E/23/182": [
@@ -27115,6 +27193,19 @@
       "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co2060/E23/NexClinic/"
     },
     {
+      "title": "Air Pollution Prediction Pipeline CO5420 Group 10",
+      "category": {
+        "code": "co542",
+        "title": "Neural Networks Projects (CO542)",
+        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co542/"
+      },
+      "project_url": "https://projects.ce.pdn.ac.lk/co542/e23/Air-Pollution-Prediction-Pipeline-CO5420-Group-10/",
+      "repo_url": "https://github.com/cepdnaclk/e23-co542-Air-Pollution-Prediction-Pipeline-CO5420-Group-10",
+      "page_url": "https://cepdnaclk.github.io/e23-co542-Air-Pollution-Prediction-Pipeline-CO5420-Group-10",
+      "thumbnail_url": "https://cepdnaclk.github.io/e23-co542-Air-Pollution-Prediction-Pipeline-CO5420-Group-10/data/thumbnail.jpg",
+      "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co542/E23/Air-Pollution-Prediction-Pipeline-CO5420-Group-10/"
+    },
+    {
       "title": "PCB Bare Board Defect Detection",
       "category": {
         "code": "co543",
@@ -27439,6 +27530,19 @@
       "page_url": "https://cepdnaclk.github.io/e23-co2060-MPhil-PhD-Lifecycle-Management-System",
       "thumbnail_url": "https://cepdnaclk.github.io/e23-co2060-MPhil-PhD-Lifecycle-Management-System/data/thumbnail.jpg",
       "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co2060/E23/MPhil-PhD-Lifecycle-Management-System/"
+    },
+    {
+      "title": "Air Pollution Prediction Pipeline CO5420 Group 10",
+      "category": {
+        "code": "co542",
+        "title": "Neural Networks Projects (CO542)",
+        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co542/"
+      },
+      "project_url": "https://projects.ce.pdn.ac.lk/co542/e23/Air-Pollution-Prediction-Pipeline-CO5420-Group-10/",
+      "repo_url": "https://github.com/cepdnaclk/e23-co542-Air-Pollution-Prediction-Pipeline-CO5420-Group-10",
+      "page_url": "https://cepdnaclk.github.io/e23-co542-Air-Pollution-Prediction-Pipeline-CO5420-Group-10",
+      "thumbnail_url": "https://cepdnaclk.github.io/e23-co542-Air-Pollution-Prediction-Pipeline-CO5420-Group-10/data/thumbnail.jpg",
+      "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co542/E23/Air-Pollution-Prediction-Pipeline-CO5420-Group-10/"
     }
   ],
   "E/23/454": [
