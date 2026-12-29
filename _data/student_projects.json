@@ -24362,6 +24362,19 @@
       "api_url": "https://api.ce.pdn.ac.lk/projects/v1/co226/E22/Forensic-Medical-Records-Management-System/"
     },
     {
+      "title": "Pulse Care",
+      "category": {
+        "code": "3yp",
+        "title": "Cyber-Physical Systems Projects",
+        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/"
+      },
+      "project_url": "https://projects.ce.pdn.ac.lk/3yp/e22/Pulse-Care/",
+      "repo_url": "https://github.com/cepdnaclk/e22-3yp-Pulse-Care",
+      "page_url": "https://cepdnaclk.github.io/e22-3yp-Pulse-Care",
+      "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/3yp/thumbnail.jpg",
+      "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/E22/Pulse-Care/"
+    },
+    {
       "title": "Crop Yield Optimization and Intelligent Plant Disease Analysis",
       "category": {
         "code": "co2060",
@@ -24486,6 +24499,19 @@
     }
   ],
   "E/22/132": [
+    {
+      "title": "Pulse Care",
+      "category": {
+        "code": "3yp",
+        "title": "Cyber-Physical Systems Projects",
+        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/"
+      },
+      "project_url": "https://projects.ce.pdn.ac.lk/3yp/e22/Pulse-Care/",
+      "repo_url": "https://github.com/cepdnaclk/e22-3yp-Pulse-Care",
+      "page_url": "https://cepdnaclk.github.io/e22-3yp-Pulse-Care",
+      "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/3yp/thumbnail.jpg",
+      "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/E22/Pulse-Care/"
+    },
     {
       "title": "AI Integrated Ecommerce Platform",
       "category": {
@@ -24794,6 +24820,19 @@
     }
   ],
   "E/22/180": [
+    {
+      "title": "Pulse Care",
+      "category": {
+        "code": "3yp",
+        "title": "Cyber-Physical Systems Projects",
+        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/"
+      },
+      "project_url": "https://projects.ce.pdn.ac.lk/3yp/e22/Pulse-Care/",
+      "repo_url": "https://github.com/cepdnaclk/e22-3yp-Pulse-Care",
+      "page_url": "https://cepdnaclk.github.io/e22-3yp-Pulse-Care",
+      "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/3yp/thumbnail.jpg",
+      "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/E22/Pulse-Care/"
+    },
     {
       "title": "AI Integrated Ecommerce Platform",
       "category": {
@@ -25410,6 +25449,19 @@
     }
   ],
   "E/22/288": [
+    {
+      "title": "Pulse Care",
+      "category": {
+        "code": "3yp",
+        "title": "Cyber-Physical Systems Projects",
+        "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/"
+      },
+      "project_url": "https://projects.ce.pdn.ac.lk/3yp/e22/Pulse-Care/",
+      "repo_url": "https://github.com/cepdnaclk/e22-3yp-Pulse-Care",
+      "page_url": "https://cepdnaclk.github.io/e22-3yp-Pulse-Care",
+      "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/3yp/thumbnail.jpg",
+      "api_url": "https://api.ce.pdn.ac.lk/projects/v1/3yp/E22/Pulse-Care/"
+    },
     {
       "title": "AI Integrated Ecommerce Platform",
       "category": {
