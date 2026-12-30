@@ -188,8 +188,23 @@
     "projects": {}
   },
   "asithab@eng.pdn.ac.lk": {
-    "count": 17,
+    "count": 18,
     "projects": {
+      "e21": [
+        {
+          "title": "Linux Telemetry Acquisition Duration",
+          "category": {
+            "code": "4yp",
+            "title": "Undergraduate Research Projects",
+            "api_url": "https://api.ce.pdn.ac.lk/projects/v1/4yp/"
+          },
+          "project_url": "https://projects.ce.pdn.ac.lk/4yp/e21/Linux-Telemetry-Acquisition-Duration/",
+          "repo_url": "https://github.com/cepdnaclk/e21-4yp-Linux-Telemetry-Acquisition-Duration",
+          "page_url": "https://cepdnaclk.github.io/e21-4yp-Linux-Telemetry-Acquisition-Duration",
+          "thumbnail_url": "https://projects.ce.pdn.ac.lk/data/categories/4yp/thumbnail.jpg",
+          "api_url": "https://api.ce.pdn.ac.lk/projects/v1/4yp/E21/Linux-Telemetry-Acquisition-Duration/"
+        }
+      ],
       "e19": [
         {
           "title": "AI Driven Decision Making Models for Corporate Applications",
